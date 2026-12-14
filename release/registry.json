@@ -9,10 +9,28 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-14T11:34:43+00:00",
       "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:1b6a46de0aeba900",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2 add explicit priority/escalate rules, examples, and lower temperature to 0.1",
+      "created_at": "2026-12-14T11:35:44+00:00",
+      "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:a805b72e92ea3f94",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Giảm chi phí output token theo yêu cầu tài chính",
+      "created_at": "2026-12-14T11:36:57+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +39,27 @@
       "to": 1,
       "at": "2026-12-14T11:34:43+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-14T11:35:47+00:00",
+      "reason": "release rel-04105e6d8c PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-14T11:37:01+00:00",
+      "reason": "override emergency-promotion-v1: Sales yeu cau phat hanh gap trong dem (INC-2026-01)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-14T11:37:03+00:00",
+      "reason": "rollback: Regression nghiem trong do max_tokens=40 cat cut JSON (INC-2026-01)"
     }
   ]
 }
