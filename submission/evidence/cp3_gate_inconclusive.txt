@@ -1,0 +1,4 @@
+
+GATE (gate-v1): INCONCLUSIVE
+  - candidate thiếu mẫu: n=10 < 15
+exit_code=2
